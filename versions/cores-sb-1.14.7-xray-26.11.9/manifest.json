@@ -1,0 +1,51 @@
+{
+  "schema_version": 2,
+  "distribution": "github-raw",
+  "repository": "Alsyok/argo",
+  "release_tag": "cores-sb-1.14.7-xray-26.11.9",
+  "synced_at": "2026-12-01T22:48:41.710399+00:00",
+  "cores": {
+    "sing-box": {
+      "version": "v1.14.7",
+      "upstream_repository": "SagerNet/sing-box",
+      "upstream_release": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.7",
+      "assets": {
+        "amd64": {
+          "filename": "sing-box-linux-amd64.tar.gz",
+          "sha256": "f75e976ec0159c7d4734708d66247303a3f5c923614aa37c5764bfd82e57b97a",
+          "size": 32006206,
+          "upstream_asset": "sing-box-1.14.7-linux-amd64.tar.gz",
+          "download_url": "https://raw.githubusercontent.com/Alsyok/argo/cores/versions/cores-sb-1.14.7-xray-26.11.9/sing-box-linux-amd64.tar.gz"
+        },
+        "arm64": {
+          "filename": "sing-box-linux-arm64.tar.gz",
+          "sha256": "281d1ac13395622b14c79db146403fdae6d16b1eb7ac421dfbc29e55a6e0d54a",
+          "size": 29416390,
+          "upstream_asset": "sing-box-1.14.7-linux-arm64.tar.gz",
+          "download_url": "https://raw.githubusercontent.com/Alsyok/argo/cores/versions/cores-sb-1.14.7-xray-26.11.9/sing-box-linux-arm64.tar.gz"
+        }
+      }
+    },
+    "xray": {
+      "version": "v26.11.9",
+      "upstream_repository": "XTLS/Xray-core",
+      "upstream_release": "https://github.com/XTLS/Xray-core/releases/tag/v26.11.9",
+      "assets": {
+        "amd64": {
+          "filename": "xray-linux-amd64.zip",
+          "sha256": "b651f7e1d9966ee2c1b1ee1bf8b52c72771824d3065dce96bbc8bcc19ed95f82",
+          "size": 16754078,
+          "upstream_asset": "Xray-linux-64.zip",
+          "download_url": "https://raw.githubusercontent.com/Alsyok/argo/cores/versions/cores-sb-1.14.7-xray-26.11.9/xray-linux-amd64.zip"
+        },
+        "arm64": {
+          "filename": "xray-linux-arm64.zip",
+          "sha256": "64ed6858982a7f5eb85d88b811089063bd4f17561f4c8f44e0f1dc8e6f6430be",
+          "size": 15231921,
+          "upstream_asset": "Xray-linux-arm64-v8a.zip",
+          "download_url": "https://raw.githubusercontent.com/Alsyok/argo/cores/versions/cores-sb-1.14.7-xray-26.11.9/xray-linux-arm64.zip"
+        }
+      }
+    }
+  }
+}
