@@ -2,27 +2,27 @@
   "schema_version": 2,
   "distribution": "github-raw",
   "repository": "Alsyok/argo",
-  "release_tag": "cores-sb-1.14.8-xray-26.11.9",
-  "synced_at": "2026-12-06T13:40:28.646468+00:00",
+  "release_tag": "cores-sb-1.14.9-xray-26.11.9",
+  "synced_at": "2026-12-11T21:02:05.350754+00:00",
   "cores": {
     "sing-box": {
-      "version": "v1.14.8",
+      "version": "v1.14.9",
       "upstream_repository": "SagerNet/sing-box",
-      "upstream_release": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.8",
+      "upstream_release": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.9",
       "assets": {
         "amd64": {
           "filename": "sing-box-linux-amd64.tar.gz",
-          "sha256": "6e8f1df4be5a483351e55a2e6ab24e21b7a2c804d2d787a7899c7a969ee9f9b7",
-          "size": 32060183,
-          "upstream_asset": "sing-box-1.14.8-linux-amd64.tar.gz",
-          "download_url": "https://raw.githubusercontent.com/Alsyok/argo/cores/versions/cores-sb-1.14.8-xray-26.11.9/sing-box-linux-amd64.tar.gz"
+          "sha256": "24cadd90f6907ea0c5786a7dd61a3bfc1aa6b6fd0c4455fcf8737b57f6018f33",
+          "size": 32066841,
+          "upstream_asset": "sing-box-1.14.9-linux-amd64.tar.gz",
+          "download_url": "https://raw.githubusercontent.com/Alsyok/argo/cores/versions/cores-sb-1.14.9-xray-26.11.9/sing-box-linux-amd64.tar.gz"
         },
         "arm64": {
           "filename": "sing-box-linux-arm64.tar.gz",
-          "sha256": "26f6c5b2d0b5aa6d7397e55dfe594bdcd4cdb2a40e196bbe01c2acacd111fd70",
-          "size": 29459514,
-          "upstream_asset": "sing-box-1.14.8-linux-arm64.tar.gz",
-          "download_url": "https://raw.githubusercontent.com/Alsyok/argo/cores/versions/cores-sb-1.14.8-xray-26.11.9/sing-box-linux-arm64.tar.gz"
+          "sha256": "4b5430e10694163a03abe0781213a4e1d9120394c21b65edcd6337d1b3a0d505",
+          "size": 29467651,
+          "upstream_asset": "sing-box-1.14.9-linux-arm64.tar.gz",
+          "download_url": "https://raw.githubusercontent.com/Alsyok/argo/cores/versions/cores-sb-1.14.9-xray-26.11.9/sing-box-linux-arm64.tar.gz"
         }
       }
     },
@@ -36,14 +36,14 @@
           "sha256": "b651f7e1d9966ee2c1b1ee1bf8b52c72771824d3065dce96bbc8bcc19ed95f82",
           "size": 16754078,
           "upstream_asset": "Xray-linux-64.zip",
-          "download_url": "https://raw.githubusercontent.com/Alsyok/argo/cores/versions/cores-sb-1.14.8-xray-26.11.9/xray-linux-amd64.zip"
+          "download_url": "https://raw.githubusercontent.com/Alsyok/argo/cores/versions/cores-sb-1.14.9-xray-26.11.9/xray-linux-amd64.zip"
         },
         "arm64": {
           "filename": "xray-linux-arm64.zip",
           "sha256": "64ed6858982a7f5eb85d88b811089063bd4f17561f4c8f44e0f1dc8e6f6430be",
           "size": 15231921,
           "upstream_asset": "Xray-linux-arm64-v8a.zip",
-          "download_url": "https://raw.githubusercontent.com/Alsyok/argo/cores/versions/cores-sb-1.14.8-xray-26.11.9/xray-linux-arm64.zip"
+          "download_url": "https://raw.githubusercontent.com/Alsyok/argo/cores/versions/cores-sb-1.14.9-xray-26.11.9/xray-linux-arm64.zip"
         }
       }
     }
